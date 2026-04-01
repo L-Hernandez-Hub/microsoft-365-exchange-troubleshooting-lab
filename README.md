@@ -23,7 +23,7 @@ User was unable to receive emails. Sender received a Non-Delivery Report indicat
 ---
 
 ### Root Cause
-Mailbox was not provisioned due to missing Exchange Online license.
+Mailbox for the recipient was not provisioned due to missing Exchange Online license.
 
 ![Screenshot 2](2-license-missing.png)
 
